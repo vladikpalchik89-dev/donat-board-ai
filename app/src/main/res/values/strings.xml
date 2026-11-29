@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DONAT BOARD AI</string>
+    <string name="app_title">DONAT BOARD AI</string>
+    <string name="app_subtitle">Учёт донатов для TikTok LIVE</string>
+    <string name="label_total">ОБЩАЯ СУММА</string>
+    <string name="label_count">ДОНАТЕРОВ</string>
+    <string name="hint_nickname">Ник донатера</string>
+    <string name="hint_amount">Сумма, ₽</string>
+    <string name="add_donation">ДОБАВИТЬ ДОНАТ</string>
+    <string name="open_history">ИСТОРИЯ</string>
+    <string name="open_board">ДОСКА</string>
+    <string name="clear_all">ОЧИСТИТЬ СПИСОК</string>
+    <string name="empty_main">Пока нет донатов. Добавьте первый донат выше.</string>
+    <string name="empty_history">В истории пока нет операций.</string>
+    <string name="empty_donor">У этого донатера нет активных донатов.</string>
+    <string name="rename">ПЕРЕИМЕНОВАТЬ</string>
+    <string name="delete_donor">УДАЛИТЬ ДОНАТЕРА</string>
+    <string name="delete_donation">УДАЛИТЬ</string>
+    <string name="donation_label">Донат</string>
+    <string name="back">НАЗАД</string>
+    <string name="exit_board">ВЫХОД</string>
+    <string name="donations_count">донатов: %1$d</string>
+    <string name="title_history">Вся история донатов</string>
+    <string name="title_donor">Донатер</string>
+    <string name="title_board">DONAT BOARD</string>
+    <string name="confirm_clear_title">Очистить список?</string>
+    <string name="confirm_clear_message">Будут удалены все донатеры и вся история донатов. Это действие нельзя отменить.</string>
+    <string name="confirm_clear_yes">УДАЛИТЬ ВСЁ</string>
+    <string name="confirm_donor_title">Удалить донатера?</string>
+    <string name="confirm_donor_message">Будут удалены ник и все его донаты из истории.</string>
+    <string name="confirm_donor_yes">УДАЛИТЬ</string>
+    <string name="cancel">ОТМЕНА</string>
+    <string name="rename_title">Новый ник</string>
+    <string name="toast_added">Добавлено: %1$s — %2$s</string>
+    <string name="toast_cleared">Список очищен</string>
+    <string name="toast_donor_deleted">Донатер удалён</string>
+    <string name="toast_donation_deleted">Донат удалён из истории</string>
+    <string name="toast_renamed">Ник обновлён</string>
+    <string name="toast_board_hint">Доска открыта. Оставьте телефон включённым.</string>
+</resources>
