@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="surface">#FF0F0A1E</color>
+    <color name="surface_2">#FF171033</color>
+    <color name="surface_3">#FF1D1242</color>
+    <color name="purple">#FF9D4EFF</color>
+    <color name="purple_deep">#FF6A00E0</color>
+    <color name="neon_blue">#FF22E6FF</color>
+    <color name="pink">#FFFF3DBB</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="muted">#FFBCAADF</color>
+    <color name="danger">#FFFF4D6D</color>
+    <color name="ic_launcher_background">#FF0A0014</color>
+</resources>
